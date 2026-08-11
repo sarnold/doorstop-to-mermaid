@@ -20,7 +20,7 @@ jobs:
       version: ${{ steps.git_ver.outputs.version }}
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -79,7 +79,7 @@ jobs:
       run: |
         echo "Package version from git: ${VERSION}"
 
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
       with:
         fetch-depth: 0
 
@@ -109,7 +109,7 @@ jobs:
     - name: Manually create pip cache dir
       run: mkdir -p ~/.cache/pip
 
-    - uses: actions/cache@v5
+    - uses: actions/cache@v6
       id: cache
       env:
         cache-name: cache-pip
