@@ -56,7 +56,9 @@ repos:
         - "munch-stubs @ git+https://github.com/VCTLabs/munch-stubs.git@main"
         - "python-to-mermaid"
         - "doorstop"
-      exclude: '^(docs/|tests/)'
+        - "click"
+        - "trogon"
+      exclude: '^(docs/|tests/|scripts/)'
 
   - repo: "https://github.com/asottile/blacken-docs"
     rev: "1.19.1"
