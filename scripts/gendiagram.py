@@ -1,4 +1,5 @@
 #!/usr/bin/env python
+# pylint: disable=W0611
 
 """
 Generate mermaid diagram source from a doorstop document tree.
