@@ -5,81 +5,8 @@ requires = [
 ]
 build-backend = "setuptools.build_meta"
 
-[project]
-name = "ds2mermaid"
-description = "A mermaid diagram generator for doorstop requirements"
-dynamic = ["version"]
-readme = "README.rst"
-license = "MIT"
-
-authors = [
-    {name = "Stephen Arnold"},
-    {email = "stephen.arnold42@gmail.com"},
-]
-
-classifiers = [
-    "Development Status :: 3 - Alpha",
-    "Environment :: Console",
-    "Intended Audience :: Developers",
-    "Operating System :: POSIX :: Linux",
-    "Operating System :: Unix",
-    "Programming Language :: Python :: 3",
-    "Topic :: Documentation",
-    "Topic :: Multimedia :: Graphics",
-    "Topic :: Software Development :: Libraries",
-    "Topic :: Software Development :: Documentation",
-    "Topic :: Software Development :: Testing",
-]
-
-dependencies = [
-    "doorstop",
-    'importlib-resources; python_version < "3.10"',
-    "munch[yaml]",
-    "python-to-mermaid",
-]
-
-requires-python = ">=3.9"
-
-[project.optional-dependencies]
-dev = [
-    "flake8",
-    "isort",
-    "mypy>=0.990",
-    "black >= 22.3.0",
-    "pylint >= 3.1.0",
-]
-cov = [
-    "covdefaults",
-    "coverage[toml]",
-]
-doc = [
-    "myst-parser",
-    "sphinx",
-    "sphinxcontrib.apidoc",
-    "sphinx_git",
-    "sphinxcontrib.mermaid",
-    "sphinx_rtd_theme<3.0",
-    "sphinx-nefertiti",
-]
-test = [
-    "pytest",
-    "pytest-cov",
-]
-
-[project.urls]
-Homepage = "https://github.com/sarnold/doorstop-to-mermaid"
-Repository = "https://github.com/sarnold/doorstop-to-mermaid.git"
-Issues = "https://github.com/sarnold/doorstop-to-mermaid/issues"
-Changelog = "https://github.com/sarnold/doorstop-to-mermaid/blob/main/CHANGELOG.rst"
-
-[tool.setuptools]
-package-dir = {"" = "src"}
-
-script-files = [
-    "scripts/gendiagram.py",
-]
-
 [tool.setuptools_scm]
+version_scheme = "post-release"
 
 [tool.pytest.ini_options]
 minversion = "6.0"
