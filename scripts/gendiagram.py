@@ -1,5 +1,4 @@
 #!/usr/bin/env python
-# pylint: disable=W0611
 
 """
 Generate mermaid diagram source from a doorstop document tree.
@@ -7,16 +6,9 @@ Generate mermaid diagram source from a doorstop document tree.
 
 import argparse
 import sys
-from typing import List
-
-import doorstop
 
 from ds2mermaid import __version__ as VERSION
-from ds2mermaid import (
-    create_diagram,
-    create_subgraph_diagram,
-    get_doorstop_doc_tree,
-)
+from ds2mermaid import create_diagram
 
 
 def main(argv=None):
