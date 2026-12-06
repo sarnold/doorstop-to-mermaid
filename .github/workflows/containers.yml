@@ -41,7 +41,7 @@ jobs:
           - debian:sid
           - fedora:latest
           - fedora:rawhide
-          - rockylinux:9
+          - rockylinux:10
         include:
           - image: debian:trixie
             pkgs: python3.13-venv
@@ -52,7 +52,7 @@ jobs:
           - image: fedora:latest
             pkgs: python3-devel python3-pip
             py3: python3
-          - image: rockylinux:9
+          - image: rockylinux:10
             pkgs: python3-devel python3-pip
             py3: python3
           - image: fedora:rawhide
