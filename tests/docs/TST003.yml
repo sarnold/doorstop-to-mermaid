@@ -17,9 +17,9 @@ ref: ''
 references:
 - keyword: REQ003
   path: tests/test_diagram.py
-  sha: d2fd2fb8d62ac0498abce5e357e8125af19d2f696d84c510ebee851253d77adf
+  sha: 20eed74130e9aacdb790c35b862584e640b0c4e05b648ae1268e6ade0445747b
   type: file
-reviewed: hJcZj0OJ5kHEL33XeiGl0f2m2O8CLt6efNGhHM0plFM=
+reviewed: 8ormashhxzcClO7HPxs1Zsm_jPTligf6nwRWDOKaOno=
 short-name: non_defconfig
 text: |
   Test non-default settings:

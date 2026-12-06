@@ -18,9 +18,9 @@ ref: ''
 references:
 - keyword: graph.subgraphs
   path: tests/test_diagram.py
-  sha: 948be873a5fe2f635eb606b7151aa646f71d41bb4c3a082456a76cce679ad416
+  sha: 20eed74130e9aacdb790c35b862584e640b0c4e05b648ae1268e6ade0445747b
   type: file
-reviewed: RINvZpMDo1HSx92Mp9pvrjeuK61qfa1wOeR-fwXgMWI=
+reviewed: 8GMB-vDbT77AMm1-gcAqzOphMk8cQ0ruAVWORPWVYA8=
 short-name: ''
 text: |
   Test subgraph and node labels:

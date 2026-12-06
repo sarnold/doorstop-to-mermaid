@@ -18,13 +18,13 @@ ref: ''
 references:
 - keyword: REQ002
   path: tests/test_diagram.py
-  sha: d2fd2fb8d62ac0498abce5e357e8125af19d2f696d84c510ebee851253d77adf
+  sha: 20eed74130e9aacdb790c35b862584e640b0c4e05b648ae1268e6ade0445747b
   type: file
 - keyword: REQ004
   path: tests/test_diagram.py
-  sha: d2fd2fb8d62ac0498abce5e357e8125af19d2f696d84c510ebee851253d77adf
+  sha: 20eed74130e9aacdb790c35b862584e640b0c4e05b648ae1268e6ade0445747b
   type: file
-reviewed: aXoUj91YPwD_pydd9_2g3NVzTDrPIA9Qc7Pkgvr3Apg=
+reviewed: o3wULsEmqNaiqsknNgHuRDkiuD83_03Yl1h7web_8ZM=
 short-name: defconfig
 text: |
   Test default settings:

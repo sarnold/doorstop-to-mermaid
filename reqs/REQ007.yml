@@ -13,11 +13,11 @@ level: 1.6
 links: []
 normative: true
 ref: ''
-reviewed: wHTH9dGABNOyYQXACv5QU3YHzSfLx4SVFJrCL6Dd7K8=
+reviewed: -NAc70BQ8lkOLC08dQnn4kn6m-QqcRYyl7CDCMmyr-U=
 short-name: ''
 text: |
   The ds2mermaid software **Shall** delegate the following behaviors to the
   calling code:
 
   * collecting doorstop data, ie, document prefixes, links, and node uids
-  * adding subgraphs nodes, and edges using the above data
+  * adding subgraphs, nodes, and edges

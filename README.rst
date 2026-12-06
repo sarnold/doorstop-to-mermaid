@@ -91,6 +91,8 @@ for the subgraph feature. The effective minimum for a *useful* diagram
 however, is a parent document *with at least one* child document that
 includes links to the parent.
 
+Note the minimum required Python version is now **3.10**.
+
 Install with pip
 ----------------
 
@@ -215,7 +217,7 @@ the ``REUSE.toml`` configuration file with license text(s) in the
 Related metadata can be (re)generated with the following tools and
 command examples.
 
-* reuse-tool_ - REUSE_ compliance linting and sdist (source files) SBOMgeneration
+* reuse-tool_ - REUSE_ compliance linting and sdist SBOM generation
 * sbom4python_ - generate SBOM with full (pip) dependency chain
 
 Commands
@@ -282,7 +284,7 @@ specifications.
     :target: https://github.com/sarnold/doorstop-to-mermaid/releases
     :alt: GitHub tag
 
-.. |python| image:: https://img.shields.io/badge/python-3.9+-blue.svg
+.. |python| image:: https://img.shields.io/badge/python-3.10+-blue.svg
     :target: https://www.python.org/downloads/
     :alt: Python
 
